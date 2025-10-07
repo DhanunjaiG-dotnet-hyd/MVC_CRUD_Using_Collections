@@ -1,0 +1,12 @@
+﻿@model Employee
+
+<form asp-action="Edit" method="post">
+    <label>Name</label>
+    <input asp-for="Name" />
+    <br />
+    <label>Salary</label>
+    <input asp-for="salary"/>
+    <input asp-for="Id" type="hidden" />
+    <br />
+    <input type="submit"  value="Save"/>
+</form>
